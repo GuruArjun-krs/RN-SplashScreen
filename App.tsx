@@ -4,8 +4,13 @@ import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 function App() {
   return (
     <SafeAreaProvider>
-      <SafeAreaView style={{flex:1}}>
-        <LottieView source={require('./src/assets/loading.json')} style={{flex:1,backgroundColor:'red'}} autoPlay loop />
+      <SafeAreaView style={{ flex: 1 }}>
+        <LottieView
+          source={require('./src/assets/loading.json')}
+          style={{ flex: 1 }}
+          autoPlay
+          loop
+        />
       </SafeAreaView>
     </SafeAreaProvider>
   );
